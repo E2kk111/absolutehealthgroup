@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { ChevronDown, Menu, X } from "lucide-react";
 
 const programs=[
+ ["AI Dividend™","/ai-dividend"],
  ["Care-in-a-Box™","/care-in-a-box"],
  ["DermalQ™ Wound Intelligence","/dermalq"],
  ["Independent Physicians","/independent-physician"],
