@@ -1,5 +1,6 @@
 
 import React, { useState, useEffect, useRef } from 'react';
+import { EnterpriseServiceLines } from './AiDividendPage';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
 import { Card, CardContent } from '../components/ui/card';
@@ -221,6 +222,7 @@ const OurSolutionsPage: React.FC = () => {
           </div>
         </section>
 
+        <EnterpriseServiceLines />
         {/* What to Expect - 3-card-horizontal */}
         <section 
           id="what-to-expect"
